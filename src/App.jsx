@@ -5,6 +5,7 @@ import Home from './components/Home/Home';
 import FloorPlanViewer from './components/FloorPlan/FloorPlan';
 import Amenities from './components/Amenities/Amenities';
 import Contact from './components/Contact/Contact';
+import About from './components/About/About';
 
 function App() {
 
@@ -13,7 +14,7 @@ function App() {
       <Navbar/>
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* <Route path="/about" element={<About />} /> */}
+        <Route path="/about" element={<About/>} />
         {/* <Route path="/overview" element={<Overview />} /> */}
         <Route path="/floor-plan" element={<FloorPlanViewer/>} />
         {/* <Route path="/price" element={<Price />} /> */}
