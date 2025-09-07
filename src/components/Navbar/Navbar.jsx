@@ -8,7 +8,7 @@ const Navbar = () => {
     <nav className="bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] text-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="text-2xl font-bold cursor-pointer">
-          <Link to="/">MallName</Link>
+          <Link to="/">Tattavam Village</Link>
         </div>
 
         {/* Desktop Menu */}
