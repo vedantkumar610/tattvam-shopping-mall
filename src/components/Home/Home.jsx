@@ -1,4 +1,5 @@
 import React from 'react';
+import Hero from '../Hero/Hero';
 
 const stores = [
   { name: 'Brand A', logo: '/brands/brandA.png' },
@@ -20,26 +21,14 @@ const galleryImages = [
 ];
 
 export default function Home() {
+  
   return (
     <main className="font-sans text-gray-800">
       
       {/* Hero Section */}
-      <section
-        id="hero"
-        className="h-screen bg-cover bg-center flex items-center justify-center"
-        style={{ backgroundImage: "url('/hero-banner.jpg')" }}
-      >
-        <div className="bg-black bg-opacity-50 p-10 rounded max-w-2xl text-center text-white">
-          <h1 className="text-5xl font-bold mb-4">Welcome to MallName</h1>
-          <p className="mb-8 text-lg opacity-90">Your ultimate destination for shopping, dining, and entertainment</p>
-          <a
-            href="#stores"
-            className="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded uppercase font-semibold transition"
-          >
-            Explore Stores
-          </a>
-        </div>
-      </section>
+     
+        <Hero />
+       
 
       {/* About Section */}
       <section id="about" className="container mx-auto p-10 md:p-20">
