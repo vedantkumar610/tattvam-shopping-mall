@@ -70,7 +70,7 @@ export default function FloorPlanViewer() {
       <h2 className="text-4xl font-bold mb-4 text-center">Floor Plans</h2>
       <p className="max-w-3xl mx-auto mb-8 text-center text-lg leading-relaxed">
         Explore the detailed layout of each floor in{" "}
-        <span className="font-semibold">MallName</span> to navigate your shopping experience easily.
+        <span className="font-semibold">Tattvam Village</span> to navigate your shopping experience easily.
       </p>
 
       {/* Floor Switcher */}
@@ -151,7 +151,7 @@ export default function FloorPlanViewer() {
         <div className="relative grid md:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
           {/* Left Side - Text in a Glass Card */}
           <div className="backdrop-blur-sm bg-white/70 rounded-2xl shadow-md p-8">
-            <h2 className="text-4xl font-extrabold text-green-800 mb-6">Design Sutra</h2>
+            <h2 className="text-4xl font-extrabold text-gray-900 mb-6">Design Sutra</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
               Tattvam Village celebrates the natural beauty of its surroundings,
               anchored by sacred Peepal and Palm trees — revered symbols of
@@ -180,7 +180,7 @@ export default function FloorPlanViewer() {
             <div className="absolute -top-24 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
               <div>
                 <p className="font-bold text-green-800">Tarang</p>
-                <p className="text-xs text-gray-600">Invites opportunities & ventures</p>
+                <p className="text-xs text-gray-600">The North Door - Invites opportunities & ventures</p>
               </div>
             </div>
 
@@ -188,7 +188,7 @@ export default function FloorPlanViewer() {
             <div className="absolute -bottom-24 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
               <div>
                 <p className="font-bold text-green-800">Karna</p>
-                <p className="text-xs text-gray-600">Ignites passion & creativity</p>
+                <p className="text-xs text-gray-600">The South Door - Ignites passion & creativity</p>
               </div>
             </div>
 
@@ -196,7 +196,7 @@ export default function FloorPlanViewer() {
             <div className="absolute right-0 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
               <div>
                 <p className="font-bold text-green-800">Aditya</p>
-                <p className="text-xs text-gray-600">Radiates growth & clarity</p>
+                <p className="text-xs text-gray-600">The East Door - Radiates growth & clarity</p>
               </div>
             </div>
 
@@ -204,7 +204,7 @@ export default function FloorPlanViewer() {
             <div className="absolute left-0 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
               <div>
                 <p className="font-bold text-green-800">Varun</p>
-                <p className="text-xs text-gray-600">Inspires progress & achievements</p>
+                <p className="text-xs text-gray-600">The West Door - Inspires progress & achievements</p>
               </div>
             </div>
           </div>
