@@ -82,11 +82,10 @@ export default function FloorPlanViewer() {
               setSelectedFloor(floor);
               resetView();
             }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition ${
-              selectedFloor.id === floor.id
-                ? "bg-green-600 text-white"
-                : "bg-white shadow text-gray-700 hover:bg-gray-200"
-            }`}
+            className={`px-4 py-2 rounded-lg text-sm font-medium transition ${selectedFloor.id === floor.id
+              ? "bg-green-600 text-white"
+              : "bg-white shadow text-gray-700 hover:bg-gray-200"
+              }`}
           >
             {floor.label}
           </button>
@@ -144,6 +143,74 @@ export default function FloorPlanViewer() {
           </button>
         </div>
       </div>
+
+      {/* ✅ New Design Sutra Section */}
+      <section className="mt-20 w-full relative bg-gradient-to-br from-[#A8D65B] via-white to-[#6BBF4F] py-16 px-6 rounded-2xl shadow-xl overflow-hidden">
+        {/* Decorative Background */}
+
+        <div className="relative grid md:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+          {/* Left Side - Text in a Glass Card */}
+          <div className="backdrop-blur-sm bg-white/70 rounded-2xl shadow-md p-8">
+            <h2 className="text-4xl font-extrabold text-green-800 mb-6">Design Sutra</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Tattvam Village celebrates the natural beauty of its surroundings,
+              anchored by sacred Peepal and Palm trees — revered symbols of
+              prosperity and divinity in Indian mythology.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Honouring India’s rich heritage and deep connection with nature,
+              the village’s design is inspired by the principles of Vaastu Shastra,
+              fostering an energetic balance that promotes harmony and well-being.
+            </p>
+            <p className="text-gray-700 leading-relaxed">
+              <span className="font-semibold">The Significance of Every Entrance:</span>
+              Each entryway to Tattvam Village is thoughtfully designed, holding unique
+              symbolic meaning and purpose.
+            </p>
+          </div>
+
+          {/* Right Side - Modern Compass Layout */}
+          <div className="relative flex justify-center items-center min-h-[350px]">
+            {/* Center Circle */}
+            <div className="absolute w-28 h-28 bg-green-600 text-white rounded-full flex items-center justify-center font-bold shadow-lg border-4 border-green-300">
+              Tattvam
+            </div>
+
+            {/* North */}
+            <div className="absolute -top-24 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
+              <div>
+                <p className="font-bold text-green-800">Tarang</p>
+                <p className="text-xs text-gray-600">Invites opportunities & ventures</p>
+              </div>
+            </div>
+
+            {/* South */}
+            <div className="absolute -bottom-24 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
+              <div>
+                <p className="font-bold text-green-800">Karna</p>
+                <p className="text-xs text-gray-600">Ignites passion & creativity</p>
+              </div>
+            </div>
+
+            {/* East */}
+            <div className="absolute right-0 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
+              <div>
+                <p className="font-bold text-green-800">Aditya</p>
+                <p className="text-xs text-gray-600">Radiates growth & clarity</p>
+              </div>
+            </div>
+
+            {/* West */}
+            <div className="absolute left-0 w-32 h-32 bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] transition rounded-full flex items-center justify-center shadow-md text-center p-4">
+              <div>
+                <p className="font-bold text-green-800">Varun</p>
+                <p className="text-xs text-gray-600">Inspires progress & achievements</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
   );
 }
