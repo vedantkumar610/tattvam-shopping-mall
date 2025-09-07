@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -7,25 +8,25 @@ const Navbar = () => {
     <nav className="bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] text-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="text-2xl font-bold cursor-pointer">
-          MallName
+          <Link to="/">Tattvam Village</Link>
         </div>
 
         {/* Desktop Menu */}
         <ul className="hidden md:flex space-x-10 mr-70">
-          <li><a href="#about" className="hover:text-yellow-400 transition">About</a></li>
-              <li><a href="#stores" className="hover:text-yellow-400 transition">Overview</a></li>
-          <li><a href="#stores" className="hover:text-yellow-400 transition">Floor Plan</a></li>
-          <li><a href="#stores" className="hover:text-yellow-400 transition">Price</a></li>
-          <li><a href="#stores" className="hover:text-yellow-400 transition">Site Plan</a></li>
-          <li><a href="#amenities" className="hover:text-yellow-400 transition">Amenities</a></li>
-          <li><a href="#location" className="hover:text-yellow-400 transition">Location</a></li>
-          <li><a href="#contact" className="hover:text-yellow-400 transition">Contact</a></li>
+          <li><a href="/about" className="hover:text-yellow-400 transition">About</a></li>
+          <li><a href="/overview" className="hover:text-yellow-400 transition">Overview</a></li>
+          <li><a href="/floor-plan" className="hover:text-yellow-400 transition">Floor Plan</a></li>
+          <li><a href="/price" className="hover:text-yellow-400 transition">Price</a></li>
+          <li><a href="/site-plan" className="hover:text-yellow-400 transition">Site Plan</a></li>
+          <li><a href="/amenities" className="hover:text-yellow-400 transition">Amenities</a></li>
+          <li><a href="/location" className="hover:text-yellow-400 transition">Location</a></li>
+          <li><a href="/contact" className="hover:text-yellow-400 transition">Contact</a></li>
         </ul>
 
         {/* Mobile Menu Button */}
         <div className="md:hidden">
-          <button 
-            onClick={() => setIsOpen(!isOpen)} 
+          <button
+            onClick={() => setIsOpen(!isOpen)}
             className="focus:outline-none"
             aria-label="Toggle menu"
           >
