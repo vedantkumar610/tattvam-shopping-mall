@@ -15,8 +15,10 @@ export default function Hero() {
     <div>
        <section
   id="hero"
-  className="sm:h-[250px] bg-center bg-cover flex justify-center items-center text-white text-center px-5 transition-all duration-700 ease-in-out"
+
+  className=" sm:h-[250px] bg-center bg-cover flex justify-center items-center text-white text-center px-5 transition-all duration-700 ease-in-out"
   style={{ backgroundImage: `url(${bannerImages[currentBannerIndex]})`, height: '700px' }}
+
 >
   <div className=" bg-opacity-50 p-10 rounded max-w-2xl">
     <h1 className="text-5xl font-bold mb-4">Welcome to Tattvam Village</h1>

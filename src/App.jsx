@@ -9,6 +9,7 @@ import About from './components/About/About';
 
 function App() {
 
+
   return (  
     <Router>
       <Navbar/>
@@ -24,6 +25,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Routes>
     </Router>
+
   );
 }
 
