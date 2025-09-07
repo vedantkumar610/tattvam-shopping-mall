@@ -21,10 +21,11 @@ const Contact = () => {
           {/* Contact Details */}
           <div className="space-y-4">
             <p className="flex items-center gap-3 text-gray-700">
-              <Phone className="w-5 h-5 text-blue-500" /> +91 98765 43210
+              <Phone className="w-5 h-5 text-blue-500" /> +91 99103 86678, +91 93000-04440
             </p>
             <p className="flex items-center gap-3 text-gray-700">
-              <Mail className="w-5 h-5 text-green-500" /> info@shoppingmall.com
+              <Mail className="w-5 h-5 text-green-500" /> inquiry@tattvamvillage.com
+
             </p>
             <p className="flex items-center gap-3 text-gray-700">
               <MapPin className="w-5 h-5 text-red-500" /> 123 City Center,
