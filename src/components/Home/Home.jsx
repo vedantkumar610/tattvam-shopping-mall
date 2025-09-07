@@ -31,14 +31,37 @@ export default function Home() {
        
 
       {/* About Section */}
-      <section id="about" className="container mx-auto p-10 md:p-20">
-        <h2 className="text-4xl font-bold mb-6 text-center">About Our Mall</h2>
-        <p className="max-w-4xl mx-auto text-center text-lg leading-relaxed">
-          MallName is the perfect blend of shopping, dining and entertainment under one roof. Located
-          in the heart of the city, our mall offers premium brands, cozy cafés, a vibrant atmosphere,
-          and top-notch amenities to enhance your shopping experience.
-        </p>
-      </section>
+      <section id="about" className="grid grid-cols-1 md:grid-cols-3 container mx-auto p-10 md:p-20 gap-6 items-center">
+  
+  {/* Left Image */}
+  <div className="flex justify-center">
+    <img src="/intro.png" alt="Mall Logo" className="h-32 w-32 object-contain" />
+  </div>
+
+  {/* Center Text */}
+  <div className="text-center md:text-left md:col-span-1 md:px-6">
+    <h2 className="text-3xl md:text-4xl font-bold mb-4 font-frasthe">About Tattvam Village</h2>
+    <p className="mb-4 text-lg">
+      Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection, discovery, and exceptional retail experiences.
+    </p>
+    <p className="mb-4 text-lg">
+      Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s rich cultural heritage with modern convenience.
+    </p>
+    <p className="text-lg">
+      This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from a modern multiplex to captivating live performances.
+    </p>
+    <p className="text-lg mt-4">
+      Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your go-to destination for lasting memories and to experience the perfect fusion of community, sustainability, and indulgence.
+    </p>
+  </div>
+
+  {/* Right Image */}
+  <div className="flex justify-center">
+    <img src="/9.jpg" alt="Mall Logo" className="h-[800px] w-32 object-contain" />
+  </div>
+
+</section>
+
 
       {/* Stores & Brands */}
       <section
@@ -119,6 +142,54 @@ export default function Home() {
           Contact Us
         </a>
       </section>
+        <div  className="min-h-screen bg-contain bg-center"
+      style={{ backgroundImage: "url('/logo/logo1.png')" }}>
+     
+    
+
+      <section id="stores" className="bg-gray-100 p-10">
+        <h2 className="text-3xl font-bold mb-6 text-center">Stores & Brands</h2>
+        {/* You can create cards or grid to showcase brands */}
+      </section>
+
+      <section id="amenities" className="container mx-auto p-10">
+        <h2 className="text-3xl font-bold mb-6 text-center">Amenities & Facilities</h2>
+        {/* List amenities with icons */}
+      </section>
+
+      <section id="location" className="bg-gray-100 p-10 text-center">
+        <h2 className="text-3xl font-bold mb-6">Location</h2>
+        {/* Embed Google Map */}
+        <div className="w-full h-64">
+          <iframe
+            title="Mall Location"
+            src="https://www.google.com/maps/embed?pb=[your-map-embed-code]"
+            className="w-full h-full border-0"
+            allowFullScreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </section>
+
+      <section id="gallery" className="container mx-auto p-10">
+        <h2 className="text-3xl font-bold mb-6 text-center">Gallery</h2>
+        {/* Image grid or slider */}
+      </section>
+
+      <section id="contact" className="bg-gray-900 text-white p-10">
+        <h2 className="text-3xl font-bold mb-6 text-center">Contact Us</h2>
+        <form className="max-w-lg mx-auto space-y-4">
+          <input type="text" placeholder="Your Name" className="w-full p-3 rounded" />
+          <input type="email" placeholder="Your Email" className="w-full p-3 rounded" />
+          <textarea placeholder="Your Message" className="w-full p-3 rounded"></textarea>
+          <button type="submit" className="bg-yellow-500 hover:bg-yellow-600 px-6 py-3 rounded font-semibold w-full">Send Message</button>
+        </form>
+      </section>
+
+      <footer className="bg-gray-800 text-gray-400 text-center p-4">
+        &copy; {new Date().getFullYear()} MallName. All rights reserved.
+      </footer>
+    </div>
     </main>
   );
 }
