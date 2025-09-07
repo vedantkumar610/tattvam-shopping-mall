@@ -1,6 +1,5 @@
 import React from 'react';
 import Hero from '../Hero/Hero';
-import Footer from '../Footer/Footer';
 
 const stores = [
   { name: 'Brand A', logo: '/4.jpg' },
@@ -308,7 +307,6 @@ export default function Home() {
 </section>
 
 
-      <Footer />
     </div>
     </main>
   );

@@ -6,6 +6,7 @@ import FloorPlanViewer from './components/FloorPlan/FloorPlan';
 import Amenities from './components/Amenities/Amenities';
 import Contact from './components/Contact/Contact';
 import About from './components/About/About';
+import Footer from './components/Footer/Footer';
 
 function App() {
 
@@ -24,6 +25,7 @@ function App() {
         {/* <Route path="/location" element={<Location />} /> */}
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <Footer/>
     </Router>
 
   );
