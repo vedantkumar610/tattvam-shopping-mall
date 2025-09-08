@@ -334,7 +334,7 @@ export default function Home() {
               Floor Plans
             </a>
 
-            {/* E-Brochure Buttonssssssssssss*/}
+            {/* E-Brochure*/}
             <a
               href="https://drive.google.com/file/d/194a2jeutf4IqeUGe3CA_QzIPUpAK_EV2/view?usp=drive_link"
               target="_blank"
