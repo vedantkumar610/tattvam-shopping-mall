@@ -319,8 +319,8 @@ export default function Home() {
 
       {/* Contact CTA */}
 
-      <div className="min-h-screen bg-contain bg-center"
-        style={{ backgroundImage: "url('/logo/logo1.png')" }}>
+      {/* <div className="min-h-screen bg-contain bg-center"
+        style={{ backgroundImage: "url('/logo/logo1.png')" }}> */}
 
 
 
@@ -371,7 +371,7 @@ export default function Home() {
 
 
 
-      </div>
+      {/* </div> */}
     </main>
   );
 }

@@ -25,7 +25,7 @@ const Navbar = () => {
         {/* Desktop Menu */}
         <ul className="hidden md:flex space-x-8 lg:text-lg  md:text-sm font-serif">
 
-          <li><Link to="/home" className="hover:text-yellow-400 transition">Home</Link></li>
+          <li><Link to="/" className="hover:text-yellow-400 transition">Home</Link></li>
           <li><Link to="/about" className="hover:text-yellow-400 transition">About</Link></li>
           {/* <li><Link to="/overview" className="hover:text-yellow-400 transition">Overview</Link></li> */}
           <li><Link to="/floor-plan" className="hover:text-yellow-400 transition">Floor Plan</Link></li>
