@@ -7,6 +7,10 @@ import Amenities from './components/Amenities/Amenities';
 import Contact from './components/Contact/Contact';
 import About from './components/About/About';
 import Footer from './components/Footer/Footer';
+import Location from './components/Location/Location';
+import Overview from './components/Overview/Overview';
+import Price from './components/Price/Price';
+import SitePlan from './components/Site Plan/SitePlan';
 
 function App() {
 
@@ -17,12 +21,12 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About/>} />
-        {/* <Route path="/overview" element={<Overview />} /> */}
+        <Route path="/overview" element={<Overview/>} />
         <Route path="/floor-plan" element={<FloorPlanViewer/>} />
-        {/* <Route path="/price" element={<Price />} /> */}
-        {/* <Route path="/site-plan" element={<SitePlan />} /> */}
+        <Route path="/price" element={<Price/>} />
+        <Route path="/site-plan" element={<SitePlan/>} />
         { <Route path="/amenities" element={<Amenities />} /> }
-        {/* <Route path="/location" element={<Location />} /> */}
+        <Route path="/location" element={<Location/>}/>
         <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer/>
