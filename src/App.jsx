@@ -20,12 +20,13 @@ function App() {
     <Router>
       <Navbar/>
       <Routes>
-        <Route path="/" element={<Home />} />
+        {/* <Route path="/" element={<Home />} /> */}
+        <Route path="/home" element={<Home />} />
         <Route path="/about" element={<About/>} />
-        <Route path="/overview" element={<Overview/>} />
+        {/* <Route path="/overview" element={<Overview/>} /> */}
         <Route path="/floor-plan" element={<FloorPlanViewer/>} />
         <Route path="/price" element={<Price/>} />
-        <Route path="/site-plan" element={<SitePlan/>} />
+        {/* <Route path="/site-plan" element={<SitePlan/>} /> */}
         <Route path="/amenities" element={<Amenities />} /> 
         <Route path="/location" element={<Location/>}/>
         <Route path="/contact" element={<Contact />} />
