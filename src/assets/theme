@@ -1,1 +1,309 @@
-bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F]
+import React, { useState, useEffect } from "react";
+import Hero from '../Hero/Hero';
+import { motion, AnimatePresence } from "framer-motion";
+
+const stores = [
+  { name: 'Brand A', logo: '/images/4.jpg' },
+  { name: 'Brand B', logo: '/images/1.jpg' },
+  { name: 'Brand C', logo: '/images/2.jpg' },
+  { name: 'Brand D', logo: '/images/1.jpg' },
+];
+
+const amenities = [
+  { icon: '🅿️', title: 'Ample Parking' },
+  { icon: '☕', title: 'Cafes & Restaurants' },
+  { icon: '🎥', title: 'Multiplex Cinema' },
+  { icon: '🛍️', title: 'Wide Range Stores' },
+];
+
+const galleryImages = [
+  '/images/1.jpg', '/images/2.jpg', '/images/3.jpg', '/images/4.jpg',
+  '/images/5.jpg', '/images/6.jpg', '/images/7.jpg', '/images/8.jpg',
+  // truncated for brevity
+];
+
+export default function Home() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const n = galleryImages.length;
+  const prevIndex = (currentIndex - 1 + n) % n;
+  const nextIndex = (currentIndex + 1) % n;
+
+  // Keyboard navigation
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "ArrowLeft") setCurrentIndex(i => (i - 1 + n) % n);
+      if (e.key === "ArrowRight") setCurrentIndex(i => (i + 1) % n);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [n]);
+
+  return (
+    <main className="font-sans text-gray-800">
+
+      {/* Hero Section */}
+      <Hero />
+
+      {/* About Section */}
+    <section
+  id="about"
+  className="container mx-auto p-6 md:p-20 flex flex-col md:grid md:grid-cols-3 gap-6 items-center"
+>
+  {/* Left Image */}
+  <div className="w-full max-w-xs md:max-w-full mx-auto md:mx-0">
+    <img
+      src="/images/intro.png"
+      alt="Mall Logo"
+      className="max-h-[800px] w-full object-cover rounded-lg shadow-lg"
+    />
+  </div>
+
+  {/* Center Text */}
+  <div className="md:col-span-1 md:px-6 max-w-full">
+    <h2 className="text-3xl md:text-4xl font-bold mb-4 font-frasthe text-center md:text-left">
+      Tattvam Parichay
+    </h2>
+    <p className="mb-4 text-base md:text-lg leading-relaxed">
+      Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the
+      city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection,
+      discovery, and exceptional retail experiences.
+    </p>
+    <p className="mb-4 text-base md:text-lg leading-relaxed">
+      Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s
+      rich cultural heritage with modern convenience.
+    </p>
+    <p className="text-base md:text-lg leading-relaxed">
+      This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle
+      essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from
+      a modern multiplex to captivating live performances.
+    </p>
+    <p className="text-base md:text-lg leading-relaxed mt-4">
+      Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your
+      go-to destination for lasting memories and to experience the perfect fusion of community,
+      sustainability, and indulgence.
+    </p>
+  </div>
+
+ {/* Right Image */}
+
+<div className="w-full max-w-xs md:max-w-[700px] opacity-0 md:opacity-100 transition-opacity duration-300 mx-auto md:mx-0">
+  <img
+    src="/images/9.jpg"
+    alt="Mall View"
+    className="max-h-[1000px] w-full h-auto object-cover rounded-lg shadow-lg"
+  />
+</div>
+
+
+
+</section>
+
+   
+
+
+
+
+      {/* Tattvas Section */}
+      <section
+        id="tattvas"
+        className="container mx-auto px-6 py-12 md:px-20 md:py-20 items-start"
+      >
+        <div className="text-center md:text-left max-w-4xl mx-auto mb-20 px-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 font-frasthe">
+            Tattvas: The 5 elements
+          </h2>
+          <p className="mb-4 text-xl md:text-2xl leading-relaxed">
+            Elements of nature— Jal, Vayu, Prithvi, Agni, and Akash. These 5 elements, known as the Tattvams, form the foundation of the universe and are intricately woven into the mall’s vision, architecture, and design.
+          </p>
+          <p className="text-xl md:text-2xl leading-relaxed">
+            Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          {/* Example element card */}
+          {[
+            { name: 'Jal', image: '/images/14.jpg', icon: '/logo/jal.png', desc: `Water is sacred and\nedified and so is\nthe tree that historically\nrepresents the place\nthat was before.` },
+            { name: 'Akash', image: '/images/18.jpg', icon: '/logo/akash.png', desc: `Space is infinite and\nboundless, holding\nthe energy and life force\nthat flows within\neverything around us.` },
+            { name: 'Vayu', image: '/images/5.jpg', icon: '/logo/vayu.png', desc: `Air connects all forms\nof life, carrying breath\nand movement, shaping\nevery living being\nand environment.` },
+            { name: 'Agni', image: '/images/6.jpg', icon: '/logo/agni.png', desc: `Fire transforms and\npurifies, illuminating\nour path and fueling\nthe strength and will\nto evolve and grow.` },
+            { name: 'Prithvi', image: '/images/12.jpg', icon: '/logo/prithvi.png', desc: `Earth provides stability,\nnourishment, and structure,\nholding life together\nthrough its abundance\nand resilience.` },
+          ].map(({ name, image, icon, desc }) => (
+            <div
+              key={name}
+              className="relative h-80 md:h-96 bg-cover bg-center rounded-lg shadow-lg"
+              style={{ backgroundImage: `url(${image})` }}
+            >
+              <div className="absolute bottom-16 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-48 mx-6 shadow-lg">
+                <img src={icon} alt={`${name} Logo`} className="h-20 w-20 mx-auto object-contain" />
+                <h3 className="text-xl font-bold mt-4">{name}</h3>
+                <p className="text-sm whitespace-pre-line mt-3 leading-relaxed">{desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Stores Section */}
+      <section id="stores" className="bg-gray-100 py-14 px-6 md:px-20">
+        <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">Stores & Brands</h2>
+
+        {/* Search Input */}
+        <div className="max-w-md mx-auto mb-10">
+          <input
+            type="text"
+            placeholder="Search brands..."
+            className="w-full p-3 rounded border focus:outline-none focus:ring-2 focus:ring-yellow-500"
+          />
+        </div>
+
+        <div className="grid gap-8 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 max-w-5xl mx-auto items-center">
+          {stores.map(({ name, logo }) => (
+            <div
+              key={name}
+              className="p-6 rounded-lg shadow hover:shadow-xl hover:scale-105 transform transition duration-300 cursor-pointer flex justify-center"
+              title={name}
+              aria-label={name}
+            >
+              <img src={logo} alt={name} className="object-contain max-h-24" loading="lazy" />
+            </div>
+          ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <button className="px-6 py-3 bg-yellow-500 text-white rounded hover:bg-yellow-600 transition">
+            Load More
+          </button>
+        </div>
+      </section>
+
+      {/* Quick Links Section */}
+      <section id="quick-links" className="bg-white py-10 px-6 md:px-20">
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center">Quick Links</h2>
+
+        <div className="flex flex-col md:flex-row justify-center gap-6 max-w-lg mx-auto">
+          <a
+            href="#store-directory"
+            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium text-center"
+          >
+            Store Directory
+          </a>
+
+          <a
+            href="#movie-bookings"
+            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium text-center"
+          >
+            Movie Bookings
+          </a>
+
+          <a
+            href="#dining"
+            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium text-center"
+          >
+            Dining
+          </a>
+        </div>
+      </section>
+
+      {/* Location Section */}
+      <section id="location" className="bg-gray-100 py-14 px-6 md:px-20 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold mb-8">Location</h2>
+        <p className="mb-6 max-w-xl mx-auto">
+          Conveniently located with easy access and plenty of parking.
+        </p>
+        <div className="mx-auto max-w-4xl h-64 md:h-96 rounded-lg overflow-hidden shadow-lg">
+          <iframe
+            title="Mall Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019234570557!2d-122.41941508468217!3d37.77492977975985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b46a6d33f%3A0x69f054f67c7c618e!2sSan%20Francisco%20Mall!5e0!3m2!1sen!2sus!4v1694095500000!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            className="border-0"
+            allowFullScreen=""
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      {/* Gallery Section */}
+      <section id="gallery" className="container mx-auto py-14 px-6 md:px-20">
+        <h2 className="text-3xl md:text-4xl font-bold mb-10 text-center">Gallery</h2>
+
+        <div className="relative flex items-center justify-center max-w-5xl mx-auto h-[300px] md:h-[500px] overflow-hidden">
+          {/* Previous Image */}
+          <motion.img
+            key={prevIndex}
+            src={galleryImages[prevIndex]}
+            alt="Previous"
+            initial={{ opacity: 0, x: -150, scale: 0.8 }}
+            animate={{ opacity: 0.6, x: -200, scale: 0.85 }}
+            exit={{ opacity: 0, x: -150 }}
+            transition={{ duration: 0.4 }}
+            className="absolute left-4 top-1/2 -translate-y-1/2 w-1/3 h-auto rounded-lg shadow-lg cursor-pointer z-10 hidden sm:block"
+            onClick={() => setCurrentIndex(prevIndex)}
+          />
+
+          {/* Current Image */}
+          <AnimatePresence mode="wait">
+            <motion.img
+              key={currentIndex}
+              src={galleryImages[currentIndex]}
+              alt="Current"
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.9 }}
+              transition={{ duration: 0.4 }}
+              className="w-full sm:w-2/3 h-full object-cover rounded-lg shadow-xl cursor-pointer z-20"
+            />
+          </AnimatePresence>
+
+          {/* Next Image */}
+          <motion.img
+            key={nextIndex}
+            src={galleryImages[nextIndex]}
+            alt="Next"
+            initial={{ opacity: 0, x: 150, scale: 0.8 }}
+            animate={{ opacity: 0.6, x: 200, scale: 0.85 }}
+            exit={{ opacity: 0, x: 150 }}
+            transition={{ duration: 0.4 }}
+            className="absolute right-4 top-1/2 -translate-y-1/2 w-1/3 h-auto rounded-lg shadow-lg cursor-pointer z-10 hidden sm:block"
+            onClick={() => setCurrentIndex(nextIndex)}
+          />
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <div
+        className="bg-contain bg-center py-20"
+        style={{ backgroundImage: "url('/logo/logo1.png')" }}
+      >
+        <section id="contact" className="bg-gray-100 text-gray-800 py-12 px-6 md:px-20 max-w-xl mx-auto rounded-lg shadow-lg">
+          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">Contact Us</h2>
+          <form className="space-y-6">
+            <input
+              type="text"
+              placeholder="Your Name"
+              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
+            />
+            <textarea
+              placeholder="Your Message"
+              rows="5"
+              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
+            ></textarea>
+            <button
+              type="submit"
+              className="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded font-semibold w-full transition"
+            >
+              Send Message
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+  );
+}

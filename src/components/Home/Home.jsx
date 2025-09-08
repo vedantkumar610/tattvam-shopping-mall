@@ -4,10 +4,10 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const stores = [
-  { name: 'Brand A', logo: '/4.jpg' },
-  { name: 'Brand B', logo: '/1.jpg' },
-  { name: 'Brand C', logo: '/2.jpg' },
-  { name: 'Brand D', logo: '/1.jpg' },
+  { name: 'Brand A', logo: '/images/4.jpg' },
+  { name: 'Brand B', logo: '/images/1.jpg' },
+  { name: 'Brand C', logo: '/images/2.jpg' },
+  { name: 'Brand D', logo: '/images/1.jpg' },
 ];
 
 const amenities = [
@@ -18,8 +18,8 @@ const amenities = [
 ];
 
 const galleryImages = [
-  '/1.jpg', '/2.jpg', '/3.jpg', '/4.jpg', '/5.jpg', '/6.jpg', '/7.jpg', '/8.jpg', '/9.jpg', '/10.jpg',
-  '/11.jpg', '/12.jpg', '/13.jpg', '/14.jpg', '/15.jpg', '/16.jpg', '/17.jpg', '/18.jpg', '/19.jpg', '/20.jpg', '/21.jpg'
+  '/images/1.jpg', '/images/2.jpg', '/images/3.jpg', '/images/4.jpg', '/images/5.jpg', '/images/6.jpg', '/images/7.jpg', '/images/8.jpg', '/images/9.jpg', '/images/10.jpg',
+  '/images/11.jpg', '/images/12.jpg', '/images/13.jpg', '/images/14.jpg', '/images/15.jpg', '/images/16.jpg', '/images/17.jpg', '/images/18.jpg', '/images/19.jpg', '/images/20.jpg', '/images/21.jpg'
 ];
 
 export default function Home() {
@@ -60,31 +60,44 @@ export default function Home() {
       <section id="about" className="flex md:grid-cols-3 container mx-auto p-10 md:p-20 gap-6 items-center">
 
         {/* Left Image */}
-        <div className="flex justify-left">
-          <img src="/intro.png" alt="Mall Logo" className="h-[800px] w-40 object-cover" />
-        </div>
+        <div className="flex justify-start">
+  <img 
+    src="/images/intro.png" 
+    alt="Mall Logo" 
+    className="hidden md:block h-[800px] w-40 object-cover rounded-lg shadow-lg" 
+  />
+</div>
+
 
         {/* Center Text */}
-        <div className="text-center w-[900px] md:text-left md:col-span-1 md:px-6">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-frasthe">Tattvam Parichay</h2>
-          <p className="mb-4 text-lg">
-            Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection, discovery, and exceptional retail experiences.
-          </p>
-          <p className="mb-4 text-lg">
-            Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s rich cultural heritage with modern convenience.
-          </p>
-          <p className="text-lg">
-            This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from a modern multiplex to captivating live performances.
-          </p>
-          <p className="text-lg mt-4">
-            Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your go-to destination for lasting memories and to experience the perfect fusion of community, sustainability, and indulgence.
-          </p>
-        </div>
+      <div className="text-center sm:w-full w-full md:w-[900px] md:text-left md:col-span-1 md:px-6 px-4">
+  <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 font-frasthe">
+    Tattvam Parichay
+  </h2>
+  <p className="mb-4 text-base  sm:text-lg md:text-lg lg:text-xl">
+    Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection, discovery, and exceptional retail experiences.
+  </p>
+  <p className="mb-4 text-base sm:text-lg md:text-lg lg:text-xl">
+    Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s rich cultural heritage with modern convenience.
+  </p>
+  <p className="text-base sm:text-lg md:text-lg lg:text-xl">
+    This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from a modern multiplex to captivating live performances.
+  </p>
+  <p className="text-base sm:text-lg md:text-lg lg:text-xl mt-4">
+    Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your go-to destination for lasting memories and to experience the perfect fusion of community, sustainability, and indulgence.
+  </p>
+</div>
+
 
         {/* Right Image */}
-        <div className="flex justify-right">
-          <img src="/9.jpg" alt="Mall Logo" className="h-[1000px] w-[700px] object-cover" />
-        </div>
+        <div className="flex justify-end">
+  <img 
+    src="/images/9.jpg" 
+    alt="Mall Logo" 
+    className="hidden md:block h-[1000px] w-[700px] object-cover rounded-lg " 
+  />
+</div>
+
 
       </section>
 
@@ -92,22 +105,23 @@ export default function Home() {
       <section id="tattvas" className="container mx-auto px-6 py-12 md:px-20 md:py-20 items-start">
 
         {/* Center Text */}
-        <div className="text-center mb-20  md:text-left md:col-span-1 px-4">
-          <h2 className="text-3xl text-center  md:text-4xl font-bold mb-6 font-frasthe">
-            Tattvas: The 5 elements
-          </h2>
-          <p className="mb-4 text-2xl justify-center">
-            Elements of nature— Jal, Vayu, Prithvi, Agni, and Akash. These 5 elements, known as the Tattvams, form the foundation of the universe and are intricately woven into the mall’s vision, architecture, and design.
-          </p>
-          <p className="text-2xl">
-            Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
-          </p>
-        </div>
+        <div className="text-center mb-20 md:text-left md:col-span-1 px-4">
+  <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 font-frasthe">
+    Tattvas: The 5 elements
+  </h2>
+  <p className="mb-4 text-base sm:text-lg md:text-xl lg:text-2xl">
+    Elements of nature— Jal, Vayu, Prithvi, Agni, and Akash. These 5 elements, known as the Tattvams, form the foundation of the universe and are intricately woven into the mall’s vision, architecture, and design.
+  </p>
+  <p className="text-base sm:text-lg md:text-xl lg:text-2xl">
+    Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
+  </p>
+</div>
+
 
         {/* Elements Section */}
         <div className="md:col-span-2 grid grid-cols-1 gap-12">
           {/* Jal */}
-          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/14.jpg')" }}>
+          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/images/14.jpg')" }}>
             <div className="absolute  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
               <img src="/logo/jal.png" alt="Jal Logo" className="h-32 w-32 mx-auto object-contain" />
               <h3 className="text-2xl font-bold mt-4">Jal</h3>
@@ -122,8 +136,8 @@ export default function Home() {
           </div>
 
           {/* Akash */}
-          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/18.jpg')" }}>
-            <div className="absolute  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
+          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/images/18.jpg')" }}>
+            <div className="absolute sm:w-56  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
               <img src="/logo/akash.png" alt="Akash Logo" className="h-32 w-32 mx-auto object-contain" />
               <h3 className="text-2xl font-bold mt-4">Akash</h3>
               <p className="text-sm mt-3 leading-relaxed whitespace-pre-line">
@@ -137,7 +151,7 @@ export default function Home() {
           </div>
 
           {/* Vayu */}
-          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/5.jpg')" }}>
+          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/images/5.jpg')" }}>
             <div className="absolute  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
               <img src="/logo/vayu.png" alt="Vayu Logo" className="h-32 w-32 mx-auto object-contain" />
               <h3 className="text-2xl font-bold mt-4">Vayu</h3>
@@ -152,7 +166,7 @@ export default function Home() {
           </div>
 
           {/* Agni */}
-          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/6.jpg')" }}>
+          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/images/6.jpg')" }}>
             <div className="absolute  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
               <img src="/logo/agni.png" alt="Agni Logo" className="h-32 w-32 mx-auto object-contain" />
               <h3 className="text-2xl font-bold mt-4">Agni</h3>
@@ -167,7 +181,7 @@ export default function Home() {
           </div>
 
           {/* Prithvi */}
-          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/12.jpg')" }}>
+          <div className="relative h-[500px] bg-cover bg-center rounded-lg shadow-lg " style={{ backgroundImage: "url('/images/12.jpg')" }}>
             <div className="absolute  bottom-20 left-0 bg-[#e4f7b8] rounded-t-full text-center p-6 w-56 mx-8 -mb-20 shadow-lg">
               <img src="/logo/prithvi.png" alt="Prithvi Logo" className="h-32 w-32 mx-auto object-contain" />
               <h3 className="text-2xl font-bold mt-4">Prithvi</h3>
