@@ -1,12 +1,24 @@
 @import "tailwindcss";
 
 @font-face {
-	font-family: 'Frastha THIN';
-	src: url('/Frastha Thin.otf') format('opentype');
-	font-weight: normal;
-	font-style: normal;
+  font-family: 'Frastha THIN';
+  src: url('/fonts/Frastha Thin.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Epunda Slab';
+  src: url('/fonts/EpundaSlab-VariableFont_wght.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --font-frastha: 'Frastha THIN', Arial, sans-serif;
+  --font-epunda: 'Epunda Slab', serif;
 }
 
 body {
-	font-family: 'Frastha THIN', Arial, sans-serif;
+  font-family: var(--font-frastha);
 }
