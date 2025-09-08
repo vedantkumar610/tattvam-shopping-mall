@@ -5,14 +5,14 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] text-white shadow-md sticky top-0 z-50">
-      <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <div className="text-2xl font-bold cursor-pointer">
-          <Link to="/">Tattvam Village</Link>
+    <nav className="bg-gradient-to-br from-[#A8D65B] to-[#6BBF4F] text-[#f4f5f3] shadow-md sticky top-0 z-50 ">
+      <div className="container   flex justify-between items-center">
+        <div className="text-xl w-64 bg-white font-bold cursor-pointer">
+          <Link to="/"><img src="/logo/tattvam.png" alt="Tattvam Village" className="h-30 ml-15" /></Link>
         </div>
 
         {/* Desktop Menu */}
-        <ul className="hidden md:flex space-x-10 mr-70">
+        <ul className="hidden md:flex space-x-10 mr-70 text-xl font-serif ">
           <li><a href="/about" className="hover:text-yellow-400 transition">About</a></li>
           <li><a href="/overview" className="hover:text-yellow-400 transition">Overview</a></li>
           <li><a href="/floor-plan" className="hover:text-yellow-400 transition">Floor Plan</a></li>

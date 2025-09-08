@@ -2,8 +2,8 @@ import React from 'react'
 import { useState , useEffect} from 'react';
 export default function Hero() {
      const [currentBannerIndex, setCurrentBannerIndex] = useState(0);
-     
-      const bannerImages = ['/1.jpg', '/2.jpg', '/3.jpg', '/4.jpg', '/5.jpg'];
+
+      const bannerImages = ['/images/1.jpg', '/images/2.jpg', '/images/3.jpg', '/images/4.jpg', '/images/5.jpg'];
         useEffect(() => {
     const interval = setInterval(() => {
       setCurrentBannerIndex((prevIndex) => (prevIndex + 1) % bannerImages.length);
