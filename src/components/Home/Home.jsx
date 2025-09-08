@@ -61,42 +61,42 @@ export default function Home() {
 
         {/* Left Image */}
         <div className="flex justify-start">
-  <img 
-    src="/images/intro.png" 
-    alt="Mall Logo" 
-    className="hidden md:block h-[800px] w-40 object-cover rounded-lg shadow-lg" 
-  />
-</div>
+          <img
+            src="/images/intro.png"
+            alt="Mall Logo"
+            className="hidden md:block h-[800px] w-40 object-cover rounded-lg shadow-lg"
+          />
+        </div>
 
 
         {/* Center Text */}
-      <div className="text-center sm:w-full w-full md:w-[900px] md:text-left md:col-span-1 md:px-6 px-4">
-  <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 font-frasthe">
-    Tattvam Parichay
-  </h2>
-  <p className="mb-4 text-base  sm:text-lg md:text-lg lg:text-xl">
-    Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection, discovery, and exceptional retail experiences.
-  </p>
-  <p className="mb-4 text-base sm:text-lg md:text-lg lg:text-xl">
-    Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s rich cultural heritage with modern convenience.
-  </p>
-  <p className="text-base sm:text-lg md:text-lg lg:text-xl">
-    This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from a modern multiplex to captivating live performances.
-  </p>
-  <p className="text-base sm:text-lg md:text-lg lg:text-xl mt-4">
-    Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your go-to destination for lasting memories and to experience the perfect fusion of community, sustainability, and indulgence.
-  </p>
-</div>
+        <div className="text-center sm:w-full w-full md:w-[900px] md:text-left md:col-span-1 md:px-6 px-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 font-frasthe">
+            Tattvam Parichay
+          </h2>
+          <p className="mb-4 text-base  sm:text-lg md:text-lg lg:text-xl">
+            Welcome to Tattvam Village—Indore’s newest crown jewel. Strategically located in the heart of the city's emerging Growth Corridor, this premium outlet mall is designed as a hub for connection, discovery, and exceptional retail experiences.
+          </p>
+          <p className="mb-4 text-base sm:text-lg md:text-lg lg:text-xl">
+            Born from a vision to create a community-centric space, Tattvam Village beautifully blends India’s rich cultural heritage with modern convenience.
+          </p>
+          <p className="text-base sm:text-lg md:text-lg lg:text-xl">
+            This unique harmony comes to life through a wide range of apparel, home décor, and lifestyle essentials. Enjoy diverse culinary delights and immerse yourself in a world of entertainment — from a modern multiplex to captivating live performances.
+          </p>
+          <p className="text-base sm:text-lg md:text-lg lg:text-xl mt-4">
+            Whether you're visiting alone, with a partner, or as a family, Tattvam Village promises to be your go-to destination for lasting memories and to experience the perfect fusion of community, sustainability, and indulgence.
+          </p>
+        </div>
 
 
         {/* Right Image */}
         <div className="flex justify-end">
-  <img 
-    src="/images/9.jpg" 
-    alt="Mall Logo" 
-    className="hidden md:block h-[1000px] w-[700px] object-cover rounded-lg " 
-  />
-</div>
+          <img
+            src="/images/9.jpg"
+            alt="Mall Logo"
+            className="hidden md:block h-[1000px] w-[700px] object-cover rounded-lg "
+          />
+        </div>
 
 
       </section>
@@ -106,16 +106,16 @@ export default function Home() {
 
         {/* Center Text */}
         <div className="text-center mb-20 md:text-left md:col-span-1 px-4">
-  <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 font-frasthe">
-    Tattvas: The 5 elements
-  </h2>
-  <p className="mb-4 text-base sm:text-lg md:text-xl lg:text-2xl">
-    Elements of nature— Jal, Vayu, Prithvi, Agni, and Akash. These 5 elements, known as the Tattvams, form the foundation of the universe and are intricately woven into the mall’s vision, architecture, and design.
-  </p>
-  <p className="text-base sm:text-lg md:text-xl lg:text-2xl">
-    Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
-  </p>
-</div>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 font-frasthe">
+            Tattvas: The 5 elements
+          </h2>
+          <p className="mb-4 text-base sm:text-lg md:text-xl lg:text-2xl">
+            Elements of nature— Jal, Vayu, Prithvi, Agni, and Akash. These 5 elements, known as the Tattvams, form the foundation of the universe and are intricately woven into the mall’s vision, architecture, and design.
+          </p>
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl">
+            Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
+          </p>
+        </div>
 
 
         {/* Elements Section */}
@@ -233,33 +233,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="quick-links" className="bg-white py-10 px-6 md:px-20">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center">Quick Links</h2>
-
-        <div className="flex flex-col md:flex-row justify-center gap-6 max-w-lg mx-auto">
-          <a
-            href="#store-directory"
-            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium"
-          >
-            Store Directory
-          </a>
-
-          <a
-            href="#movie-bookings"
-            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium"
-          >
-            Movie Bookings
-          </a>
-
-          <a
-            href="#dining"
-            className="flex items-center justify-center bg-yellow-100 hover:bg-yellow-200 transition px-6 py-4 rounded shadow text-lg font-medium"
-          >
-            Dining
-          </a>
-        </div>
-      </section>
-
 
 
       {/* Location */}
@@ -268,19 +241,23 @@ export default function Home() {
         <p className="mb-6 max-w-xl mx-auto">
           Conveniently located with easy access and plenty of parking.
         </p>
-        <div className="mx-auto max-w-4xl h-64 md:h-96 rounded-lg overflow-hidden shadow-lg">
-          <iframe
-            title="Mall Location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019234570557!2d-122.41941508468217!3d37.77492977975985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b46a6d33f%3A0x69f054f67c7c618e!2sSan%20Francisco%20Mall!5e0!3m2!1sen!2sus!4v1694095500000!5m2!1sen!2sus"
-            width="100%"
-            height="100%"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
+
+        <div className="mx-auto max-w-4xl rounded-lg overflow-hidden shadow-lg">
+          <a
+            href="https://maps.app.goo.gl/n2fpxDiA6jqrvqyi6?g_st=ipc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/brochure/21.jpg"
+              alt="Tattvam Village Location"
+              className="w-full object-contain hover:scale-105 transition-transform duration-300"
+            />
+          </a>
         </div>
       </section>
+
+
 
       {/* Gallery */}
       <section id="gallery" className="container mx-auto py-14 px-6 md:px-20">
@@ -341,48 +318,44 @@ export default function Home() {
 
 
 
-        <section id="location" className="bg-gray-100 p-10 text-center">
-          <h2 className="text-3xl font-bold mb-6">Location</h2>
-          {/* Embed Google Map */}
-          <div className="w-full h-64">
-            <iframe
-              title="Mall Location"
-              src="https://www.google.com/maps/embed?pb=[your-map-embed-code]"
-              className="w-full h-full border-0"
-              allowFullScreen=""
-              loading="lazy"
-            ></iframe>
+
+        {/* Download Section  */}
+        <section id="downloads" className="bg-white py-16 px-6 md:px-20">
+          <h2 className="text-3xl font-bold mb-10 text-center text-gray-800">Downloads</h2>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            {/* Floor Plans */}
+            <a
+              href="/PDFs/FloorPlan.pdf"
+              download
+              className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
+            >
+              Floor Plans
+            </a>
+
+            {/* E-Brochure */}
+            <a
+              href="/PDFs/E-Brochure.pdf"
+              download
+              className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
+            >
+              E-Brochure
+            </a>
+
+            {/* Master Plan */}
+            <a
+              href="#"
+              className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
+            >
+              Master Plan
+            </a>
           </div>
         </section>
 
 
 
-        <section id="contact" className="bg-gray-100 text-gray-800 py-12 px-6 md:px-20">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">Contact Us</h2>
-          <form className="max-w-lg mx-auto space-y-6 bg-white p-8 rounded-lg shadow-md">
-            <input
-              type="text"
-              placeholder="Your Name"
-              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
-            />
-            <input
-              type="email"
-              placeholder="Your Email"
-              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
-            />
-            <textarea
-              placeholder="Your Message"
-              rows="5"
-              className="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"
-            ></textarea>
-            <button
-              type="submit"
-              className="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded font-semibold w-full transition"
-            >
-              Send Message
-            </button>
-          </form>
-        </section>
+
+
 
 
       </div>
