@@ -11,6 +11,7 @@ import Location from './components/Location/Location';
 import Overview from './components/Overview/Overview';
 import Price from './components/Price/Price';
 import SitePlan from './components/Site Plan/SitePlan';
+import ChatBot from './components/Chat Bot/ChatBot';
 
 function App() {
 
@@ -25,10 +26,11 @@ function App() {
         <Route path="/floor-plan" element={<FloorPlanViewer/>} />
         <Route path="/price" element={<Price/>} />
         <Route path="/site-plan" element={<SitePlan/>} />
-        { <Route path="/amenities" element={<Amenities />} /> }
+        <Route path="/amenities" element={<Amenities />} /> 
         <Route path="/location" element={<Location/>}/>
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <ChatBot/>
       <Footer/>
     </Router>
 
