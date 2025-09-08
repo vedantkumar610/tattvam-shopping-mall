@@ -326,8 +326,9 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             {/* Floor Plans */}
             <a
-              href="/PDFs/FloorPlan.pdf"
-              download
+              href="https://drive.google.com/file/d/1gwdboPYgTfzl_XA-VS38zlyxoUUboFi-/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
             >
               Floor Plans
@@ -335,8 +336,9 @@ export default function Home() {
 
             {/* E-Brochure */}
             <a
-              href="/PDFs/E-Brochure.pdf"
-              download
+              href="https://drive.google.com/file/d/194a2jeutf4IqeUGe3CA_QzIPUpAK_EV2/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
             >
               E-Brochure
@@ -345,12 +347,15 @@ export default function Home() {
             {/* Master Plan */}
             <a
               href="#"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full h-20 flex items-center justify-center bg-green-500 hover:bg-green-600 transition rounded-lg shadow-md text-lg font-semibold text-white text-center"
             >
               Master Plan
             </a>
           </div>
         </section>
+
 
 
 
