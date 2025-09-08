@@ -61,6 +61,7 @@ export default function Home() {
 
         {/* Left Image */}
         <div className="flex justify-start">
+
           <img
             src="/images/intro.png"
             alt="Mall Logo"
@@ -89,14 +90,17 @@ export default function Home() {
         </div>
 
 
+
         {/* Right Image */}
         <div className="flex justify-end">
+
           <img
             src="/images/9.jpg"
             alt="Mall Logo"
             className="hidden md:block h-[1000px] w-[700px] object-cover rounded-lg "
           />
         </div>
+
 
 
       </section>
@@ -106,6 +110,7 @@ export default function Home() {
 
         {/* Center Text */}
         <div className="text-center mb-20 md:text-left md:col-span-1 px-4">
+
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 font-frasthe">
             Tattvas: The 5 elements
           </h2>
@@ -116,6 +121,7 @@ export default function Home() {
             Each element represents a vital force, influencing the physical and spiritual experience of those who enter Tattvam Village.
           </p>
         </div>
+
 
 
         {/* Elements Section */}
@@ -235,6 +241,7 @@ export default function Home() {
 
 
 
+
       {/* Location */}
       <section id="location" className="bg-gray-100 py-14 px-6 md:px-20 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-8">Location</h2>
@@ -256,6 +263,7 @@ export default function Home() {
           </a>
         </div>
       </section>
+
 
 
 
@@ -319,6 +327,7 @@ export default function Home() {
 
 
 
+
         {/* Download Section  */}
         <section id="downloads" className="bg-white py-16 px-6 md:px-20">
           <h2 className="text-3xl font-bold mb-10 text-center text-gray-800">Downloads</h2>
@@ -353,10 +362,9 @@ export default function Home() {
             >
               Master Plan
             </a>
+
           </div>
         </section>
-
-
 
 
 
